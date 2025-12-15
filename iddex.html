@@ -12,9 +12,14 @@
   <div id="root"></div>
   <script type="text/babel">
     const App = () => {
+      const title="welcome to my website"
+      const subtitle= "this is website for learning react" 
       return (
-        <div>
+        <div className="app">
           <h1>My first react componet</h1>
+          <h1>{title}</h1>
+          <h1>{subtitle}</h1>
+          <p>today's date is : {new Date().toDateString()}</p>
           </div>
       )
     };
